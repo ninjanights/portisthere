@@ -1,8 +1,11 @@
 import express from "express";
-import { registerUserC } from "../controllers/user.js";
+import { signupC, verifyOtpC } from "../controllers/user.js";
 const router = express.Router();
 
 // register a new user.
-router.post("/register", registerUserC)
+router.post("/signup", signupC);
 
-export default router
+// verify otp.
+router.post("/verifyotp", verifyOtpC);
+
+export default router;

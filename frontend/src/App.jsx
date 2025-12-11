@@ -13,10 +13,11 @@ import Home from "./components/Home";
 import Profile from "./components/Profile";
 import Login from "./components/Login";
 import Signup from "./components/Signup";
+import Register from "./components/Register";
 
 function App() {
   return (
-    <div className="flex min-h-screen flex-col bg-neutral-400 md:items-center dark:bg-neutral-900">
+    <div className="text-neutral-300 flex min-h-screen flex-col bg-neutral-400 md:items-center dark:bg-neutral-900">
       <Router>
         <NavBar />
         <Routes>
@@ -25,11 +26,9 @@ function App() {
           <Route path="/profile" element={<Profile />}></Route>
 
           <Route path="/login" element={<Login />}></Route>
-          <Route path="/signup" element={<Signup />}></Route>
+          <Route path="/signup" element={<Register />}></Route>
         </Routes>
       </Router>
-
-      <p className="">Here</p>
     </div>
   );
 }

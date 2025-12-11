@@ -8,6 +8,7 @@ const db = mysql.createPool({
   user: process.env.DB_USER,
   password: process.env.DB_PASSWORD,
   database: process.env.DB_NAME,
+  DB_PORT: process.env.DB_PORT,
 });
 
 db.getConnection((err, connection) => {
